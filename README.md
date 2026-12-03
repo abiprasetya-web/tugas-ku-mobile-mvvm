@@ -148,7 +148,15 @@ No additional setup is required — there are no Firebase credentials or environ
 
 ## Screenshots
 
-*(Screenshots are captured from a running device and can be added here before submission.)*
+Captured from a running Android emulator (Medium Phone, API 36):
+
+| Today | Upcoming |
+|---|---|
+| ![Today](screenshots/01_today.png) | ![Upcoming](screenshots/02_upcoming.png) |
+
+| Smart Capture | Courses |
+|---|---|
+| ![Smart Capture](screenshots/03_smart_capture.png) | ![Courses](screenshots/04_courses.png) |
 
 ## Testing
 
